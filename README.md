@@ -1,4 +1,4 @@
-<h1 align="center">Salut, moi c'est McKevin 👋</h1>
+<h1 align="center">Salut, moi c'est McKevin </h1>
 <h3 align="center">Développeur full-stack web & mobile · Étudiant en M2 Architecture et Développement Logiciel à 3iL Ingénieurs</h3>
 
 <p align="center">
